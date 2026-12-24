@@ -1,0 +1,19 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+
+# Testing and cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating system files
+Thumbs.db
+.DS_Store
