@@ -1,0 +1,13 @@
+event_id,timestamp,username,result,source_ip,source_type,device_id,auth_method
+EVT-001,2026-12-24T02:14:00+05:00,a.ahmed,failure,203.0.113.45,external,UNKNOWN,password
+EVT-002,2026-12-24T02:15:00+05:00,a.ahmed,failure,203.0.113.45,external,UNKNOWN,password
+EVT-003,2026-12-24T02:15:30+05:00,a.ahmed,failure,203.0.113.45,external,UNKNOWN,password
+EVT-004,2026-12-24T02:16:00+05:00,a.ahmed,failure,203.0.113.45,external,UNKNOWN,password
+EVT-005,2026-12-24T02:17:00+05:00,a.ahmed,failure,203.0.113.45,external,UNKNOWN,password
+EVT-006,2026-12-24T02:18:00+05:00,a.ahmed,success,203.0.113.45,external,UNKNOWN,password
+EVT-007,2026-12-24T08:40:00+05:00,a.ahmed,success,10.20.0.12,internal,WIN-014,password
+EVT-008,2026-12-24T09:02:00+05:00,a.ahmed,success,10.20.0.12,internal,WIN-014,password
+EVT-009,2026-12-24T09:05:00+05:00,s.khan,failure,10.20.0.15,internal,WIN-007,password
+EVT-010,2026-12-24T09:06:00+05:00,s.khan,success,10.20.0.15,internal,WIN-007,password
+EVT-011,2026-12-24T10:30:00+05:00,m.ali,failure,10.20.0.18,internal,WIN-009,password
+EVT-012,2026-12-24T10:31:00+05:00,m.ali,success,10.20.0.18,internal,WIN-009,password
